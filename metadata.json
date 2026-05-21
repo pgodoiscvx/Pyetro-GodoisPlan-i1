@@ -1,0 +1,6 @@
+{
+  "name": "Gotwo Estudos",
+  "description": "Uma plataforma de estudos e revisão para o ensino médio do IFFar Campus Santo Ângelo, integrando video-aulas e materiais em PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
